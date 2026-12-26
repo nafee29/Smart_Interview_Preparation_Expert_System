@@ -47,8 +47,8 @@ This project requires SWI-Prolog to be installed on your system and added to you
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/yourusername/smartprep-ai.git
-    cd smartprep-ai
+    git clone https://github.com/nafee29/Smart_Interview_Preparation_Expert_System.git
+    cd Smart_Interview_Preparation_Expert_System
     ```
 
 2.  **Install the necessary Python libraries:**
@@ -69,3 +69,10 @@ The development of this system was supported by several core technologies and lo
 *   **[PySwip](https://github.com/yuce/pyswip)**: A Python library that allows the application to query the Prolog knowledge base.
 *   **[Streamlit](https://docs.streamlit.io/)**: The framework used to build the interactive web dashboard and UI.
 *   **Explainable AI (XAI)**: Theoretical framework used to ensure system transparency and rule-based traceability.
+
+## Contributors
+
+| | Name | GitHub |
+| --- | --- | --- |
+| <img src="https://github.com/nafee29.png?size=80" width="40" alt=""> | Nafay Anjum | [@nafee29](https://github.com/nafee29) |
+| <img src="https://github.com/sidra-16.png?size=80" width="40" alt=""> | Sidra Tul Muntaha | [@sidra-16](https://github.com/sidra-16) |
